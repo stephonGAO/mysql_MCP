@@ -1,0 +1,4 @@
+<config>
+  <DebugRun>True</DebugRun>
+  <POOL_SIZE>4</POOL_SIZE>
+</config>
